@@ -157,8 +157,8 @@
   }
   </script>
 
-  <link rel="preload" href="/css/style.css?v=20260904" as="style">
-  <link rel="stylesheet" href="/css/style.css?v=20260904">
+  <link rel="preload" href="/css/style.css?v=20261214" as="style">
+  <link rel="stylesheet" href="/css/style.css?v=20261214">
 </head>
 <body>
   <a href="#hero" class="skip-link">Skip to content</a>
@@ -231,7 +231,7 @@
           <div class="about-text reveal reveal-delay-1">
             <p>I run <strong>Blaine Heffron Consulting</strong>. I help small businesses turn messy inboxes, calendars, CRMs, accounting tools, and spreadsheets into one operating view. The system can draft follow-ups, summaries, exceptions, and payment work, but your team still decides what goes out.</p>
             <p>I have a PhD in physics from the University of Tennessee. I worked on the PROSPECT neutrino experiment at the High Flux Isotope Reactor at Oak Ridge National Lab. My dissertation focused on understanding background radiation produced by the reactor and using machine learning to improve background rejection.</p>
-            <p>Recent work: a private operations cockpit platform, <a href="https://stockforge.ai" target="_blank" rel="noopener">StockForge</a>, <a href="https://songcraftgame.com" target="_blank" rel="noopener">Songcraft</a>, Stellar tooling, and custom software for teams stuck in process.</p>
+            <p>Recent work: client websites and portals like the <a href="https://www.wytheweddings.com/" target="_blank" rel="noopener">Wythe Weddings</a> planning portal and <a href="https://sandbargeo.com/" target="_blank" rel="noopener">Sandbar</a>, <a href="https://github.com/BlaineHeffron/business-os" target="_blank" rel="noopener">BusinessOS</a>, <a href="https://stockforge.ai" target="_blank" rel="noopener">StockForge</a>, <a href="https://songcraftgame.com" target="_blank" rel="noopener">Songcraft</a>, and agent tooling such as <a href="https://github.com/BlaineHeffron/cadre" target="_blank" rel="noopener">Cadre</a>.</p>
             <p>I'm most useful when the work is messy enough for AI to help, but important enough that a person should still review it.</p>
             <div class="skills-grid">
               <span class="skill-pill">Business systems automation</span>
@@ -424,25 +424,81 @@
       <div class="container">
         <div class="reveal">
           <h2 class="section-title">Selected work</h2>
-          <p class="section-desc">A handful of recent projects across ops software, developer tooling, and technical systems.</p>
+          <p class="section-desc">Recent client websites, portals, and automation builds, alongside ops platforms, developer tooling, and technical systems.</p>
         </div>
         <div class="portfolio-grid">
           <article class="project-card featured reveal reveal-delay-1">
-            <span class="card-badge">Private platform build</span>
-            <h3>Operations cockpit platform</h3>
-            <p>My private automation engine for client cockpits: workflow queues, review gates, connector health, agent-assisted drafts, and logged operating views.</p>
+            <div class="card-media">
+              <img src="/images/portfolio/wythe-weddings-portal.webp" alt="Wythe Weddings planning portal showing a sample couple's checklist, progress, and event manager details" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
+            <span class="card-badge">Client portal · Wix/Velo</span>
+            <h3>Wythe Weddings planning portal</h3>
+            <p>A members-only planning portal for Wythe Hotel's wedding couples. Each couple gets a checklist grouped by planning area, a countdown and progress tracker, overdue-task reminders, and their event manager's contact details. Built on Wix with Velo backend code and Google Sheets integration, with the site code versioned in GitHub.</p>
             <div class="card-tags">
-              <span class="tag">Rust</span>
-              <span class="tag">Operations dashboards</span>
+              <span class="tag">Wix</span>
+              <span class="tag">Velo</span>
+              <span class="tag">Client portal</span>
               <span class="tag">Workflow automation</span>
-              <span class="tag">Human review</span>
+            </div>
+            <div class="card-links">
+              <a href="https://www.wytheweddings.com/" target="_blank" rel="noopener" class="card-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live site
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card featured reveal reveal-delay-2">
+            <div class="card-media">
+              <img src="/images/portfolio/sandbar-land-surveying.webp" alt="Sandbar Land Surveying homepage" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
+            <span class="card-badge">Client website · Lead automation</span>
+            <h3>Sandbar Land Surveying</h3>
+            <p>Marketing website for a Charleston land-surveying business, built as a static site on Cloudflare Workers. Quote and contact forms post to a Worker that validates each lead and writes it to the business's ArcGIS feature layer, with analytics and ad-click attribution attached to incoming leads.</p>
+            <div class="card-tags">
+              <span class="tag">Static site</span>
+              <span class="tag">Cloudflare Workers</span>
+              <span class="tag">ArcGIS</span>
+              <span class="tag">Lead capture</span>
+              <span class="tag">GA4</span>
+            </div>
+            <div class="card-links">
+              <a href="https://sandbargeo.com/" target="_blank" rel="noopener" class="card-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live site
+              </a>
             </div>
           </article>
 
           <article class="project-card featured reveal reveal-delay-1">
+            <div class="card-media">
+              <img src="/images/portfolio/business-os.webp" alt="BusinessOS GitHub repository page" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
+            <span class="card-badge">Platform build · Open source</span>
+            <h3>BusinessOS</h3>
+            <p>A local-first operations server for small businesses. It combines workflow modules, provider connectors, approval controls, an audit trail, and a React operator interface on a Rust backend, and powers client ops dashboards and approval flows such as Slack approvals for social publishing.</p>
+            <div class="card-tags">
+              <span class="tag">Rust</span>
+              <span class="tag">React</span>
+              <span class="tag">Operations dashboards</span>
+              <span class="tag">Approvals</span>
+              <span class="tag">Audit trail</span>
+            </div>
+            <div class="card-links">
+              <a href="https://github.com/BlaineHeffron/business-os" target="_blank" rel="noopener" class="card-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card featured reveal reveal-delay-1">
+            <div class="card-media">
+              <img src="/images/portfolio/stockforge.webp" alt="StockForge homepage: manufacturing inventory management software" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
             <span class="card-badge">Current platform build</span>
             <h3>StockForge</h3>
-            <p>Inventory and operations software for a chemical-industry use case: BOMs, barcode scanning, reorder logic, and supply-chain workflows in one place.</p>
+            <p>Manufacturing inventory management software for small to mid-size manufacturers: MRP, bills of materials, barcode scanning, reorder logic, and supply-chain workflows in one place.</p>
             <div class="card-tags">
               <span class="tag">TypeScript</span>
               <span class="tag">Astro</span>
@@ -458,6 +514,10 @@
           </article>
 
           <article class="project-card featured reveal reveal-delay-2">
+            <div class="card-media">
+              <img src="/images/portfolio/songcraft.webp" alt="Songcraft homepage: a music notation game for the classroom" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
+            <span class="card-badge">CTO · EdTech product</span>
             <h3>Songcraft</h3>
             <p>A music reading game where kids play along with sheet music in real time, with classroom tools, parent tracking, and live note matching over WebSockets.</p>
             <div class="card-tags">
@@ -475,17 +535,63 @@
           </article>
 
           <article class="project-card reveal reveal-delay-1">
-            <span class="card-badge">Client platform</span>
-            <h3>Breeze Homes</h3>
-            <p>A cloud-backed platform for customer onboarding, project tracking, floor plans, photo storage, and contractor workflows.</p>
+            <div class="card-media">
+              <img src="/images/portfolio/cadre.webp" alt="Cadre GitHub repository page" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
+            <span class="card-badge">Open source · AI agents</span>
+            <h3>Cadre</h3>
+            <p>A self-hosted control plane for running, coordinating, and monitoring coding-agent sessions. It launches Claude Code, Codex, and Pi sessions, lets them message each other through an agent bus exposed over MCP, and gives one web dashboard to watch and steer them.</p>
             <div class="card-tags">
-              <span class="tag">React</span>
-              <span class="tag">TypeScript</span>
-              <span class="tag">AWS</span>
-              <span class="tag">PostgreSQL</span>
+              <span class="tag">AI agents</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MCP</span>
+              <span class="tag">Self-hosted</span>
             </div>
             <div class="card-links">
-              <a href="https://breezehomes.co/" target="_blank" rel="noopener" class="card-link">
+              <a href="https://github.com/BlaineHeffron/cadre" target="_blank" rel="noopener" class="card-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal-delay-2">
+            <div class="card-media">
+              <img src="/images/portfolio/claim-provenance-atlas.webp" alt="Claim Provenance Atlas landing page" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
+            <span class="card-badge">Research tool · Demo</span>
+            <h3>Claim Provenance Atlas</h3>
+            <p>An interactive evidence map that traces the observations, calibrations, statistical steps, and model choices a scientific claim depends on, down to where the evidence ends. The research preview covers three pilot physics claims and is labeled AI-assisted, with human validation pending.</p>
+            <div class="card-tags">
+              <span class="tag">Knowledge graphs</span>
+              <span class="tag">Scientific computing</span>
+              <span class="tag">AI-assisted research</span>
+            </div>
+            <div class="card-links">
+              <a href="https://blaineheffron.github.io/scientific-claim-provenance/" target="_blank" rel="noopener" class="card-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live demo
+              </a>
+              <a href="https://github.com/BlaineHeffron/scientific-claim-provenance" target="_blank" rel="noopener" class="card-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal-delay-1">
+            <div class="card-media">
+              <img src="/images/portfolio/inner-body-data.webp" alt="Inner Body Data homepage" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
+            <span class="card-badge">Client website</span>
+            <h3>Inner Body Data</h3>
+            <p>Website for Inner Body Data, Dr. Sinéad Corrigan's acupuncture, qigong, and yoga practice, covering services, class locations, and online courses.</p>
+            <div class="card-tags">
+              <span class="tag">Website</span>
+              <span class="tag">Cloudflare Pages</span>
+            </div>
+            <div class="card-links">
+              <a href="https://www.innerbodydata.com/" target="_blank" rel="noopener" class="card-link">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
                 Live site
               </a>
@@ -493,6 +599,9 @@
           </article>
 
           <article class="project-card reveal reveal-delay-2">
+            <div class="card-media">
+              <img src="/images/portfolio/scaffold-stellar.webp" alt="Stellar Scaffold documentation homepage" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
             <span class="card-badge">Stellar tooling</span>
             <h3>Scaffold Stellar</h3>
             <p>Developer tooling for building and shipping Stellar smart contracts with less setup friction.</p>
@@ -511,24 +620,9 @@
           </article>
 
           <article class="project-card reveal reveal-delay-1">
-            <span class="card-badge">DeFi infrastructure</span>
-            <h3>EquitX</h3>
-            <p>Contract and backend support systems for CDP indexing, price feeds, liquidity tracking, and liquidation logic on Stellar.</p>
-            <div class="card-tags">
-              <span class="tag">Rust</span>
-              <span class="tag">TypeScript</span>
-              <span class="tag">DeFi</span>
-              <span class="tag">Stellar</span>
+            <div class="card-media">
+              <img src="/images/portfolio/soroban-sdk-tools.webp" alt="soroban-sdk-tools GitHub repository page" width="1200" height="750" loading="lazy" decoding="async">
             </div>
-            <div class="card-links">
-              <a href="https://equitx.com/" target="_blank" rel="noopener" class="card-link">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                Live site
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card reveal reveal-delay-1">
             <span class="card-badge">Open-source tooling</span>
             <h3>soroban-sdk-tools</h3>
             <p>Rust proc macros and test utilities for Soroban contracts, funded through an SCF #39 Developer Tooling grant.</p>
@@ -554,6 +648,9 @@
           </article>
 
           <article class="project-card reveal reveal-delay-2">
+            <div class="card-media">
+              <img src="/images/portfolio/paper-search-mcp.webp" alt="paper-search-mcp GitHub repository page" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
             <h3>paper-search-mcp</h3>
             <p>MCP server for searching and indexing scientific papers across multiple sources, backed by local hybrid search.</p>
             <div class="card-tags">
@@ -570,6 +667,9 @@
           </article>
 
           <article class="project-card reveal reveal-delay-1">
+            <div class="card-media">
+              <img src="/images/portfolio/symbolic-math-mcp.webp" alt="symbolic-math-mcp GitHub repository page" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
             <h3>symbolic-math-mcp</h3>
             <p>MCP server for symbolic mathematics and tensor algebra in specialized technical work.</p>
             <div class="card-tags">
@@ -586,6 +686,9 @@
           </article>
 
           <article class="project-card reveal reveal-delay-2">
+            <div class="card-media">
+              <img src="/images/portfolio/ml-for-prospect.webp" alt="WaveformML GitHub repository page" width="1200" height="750" loading="lazy" decoding="async">
+            </div>
             <h3>ML for PROSPECT</h3>
             <p>CNN and GCN-based event reconstruction for the PROSPECT neutrino detector, improving usable signal statistics by 3.3%.</p>
             <div class="card-tags">
@@ -602,6 +705,41 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
                 Slides
               </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal-delay-2">
+            <span class="card-badge">Client automation</span>
+            <h3>Royall Stays social automation</h3>
+            <p>An approval-gated publishing pipeline for Royall Stays. When a new blog post goes up on their site, it drafts a social post with the link, and the owner reviews, edits, and approves it in Slack before anything is published to Instagram, Facebook, LinkedIn, or Google Business Profile. Built on BusinessOS with a Slack bridge.</p>
+            <div class="card-tags">
+              <span class="tag">BusinessOS</span>
+              <span class="tag">Slack approvals</span>
+              <span class="tag">Social publishing</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal-delay-1">
+            <span class="card-badge">Client platform</span>
+            <h3>Breeze Homes</h3>
+            <p>A cloud-backed platform for customer onboarding, project tracking, floor plans, photo storage, and contractor workflows.</p>
+            <div class="card-tags">
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">AWS</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal-delay-1">
+            <span class="card-badge">DeFi infrastructure</span>
+            <h3>EquitX</h3>
+            <p>Contract and backend support systems for CDP indexing, price feeds, liquidity tracking, and liquidation logic on Stellar.</p>
+            <div class="card-tags">
+              <span class="tag">Rust</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">DeFi</span>
+              <span class="tag">Stellar</span>
             </div>
           </article>
 
@@ -664,6 +802,11 @@
           <p class="section-desc">Academic work in neutrino physics, detector analysis, and machine learning.</p>
         </div>
         <ul class="publications-list reveal reveal-delay-1">
+          <li class="pub-item">
+            <div class="pub-title"><a href="https://arxiv.org/abs/2607.05834" target="_blank" rel="noopener">Gamma Backgrounds for Experiments at the High Flux Isotope Reactor</a></div>
+            <div class="pub-authors">M. Andriamirado et al. (PROSPECT Collaboration)</div>
+            <div class="pub-journal"><em>Preprint</em> (2026)</div>
+          </li>
           <li class="pub-item">
             <div class="pub-title"><a href="https://doi.org/10.1088/1748-0221/20/08/P08006" target="_blank" rel="noopener">Machine learning for single-ended event reconstruction in PROSPECT experiment</a></div>
             <div class="pub-authors">M. Andriamirado et al. (PROSPECT Collaboration)</div>
